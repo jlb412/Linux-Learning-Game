@@ -30,10 +30,21 @@ DECISIONS
 --- prompt the student with the answers from learning mode
 --- have the student respond with the command they were originally prompted with in learning mode
 --- have a timing function (think Kahoot - faster answers = more points, but only if they are correct)
---- give 3 chances for student to answer correctly before giving the answer and prompting them for the next question
+--- give multiple chances for student to answer correctly before giving the answer and prompting them for the next question
 --- if more than one command could work as the answer, accept any of the potential responses as correct
 - have a race your friends mode (local multiplayer; one device)
 -- players take turns answering the same question and get points based on who answered faster
 -- compatible with coding mode
 
 Visual documents link: https://docs.google.com/document/d/1UnmYRV7RfQOFHISBjS7rDFbjbFGYog2Z6cr8RaOzC80/edit?tab=t.4xwfkiqs4s82
+
+
+MUST HAVE
+Learning mode
+Scaled learning in learning mode
+
+NICE TO HAVE
+Local multiplayer
+Coding mode
+
+NOT PLANNED
